@@ -47,7 +47,7 @@ var add4 = curriedAdd(4);
 int nine = add4(5);
 ```
 
-`Curried` can be used with methods directly like this:
+`Curried` can be used with methods directly, though not as extension methods:
 
 ```c#
 int Add(a, b) => a + b;
@@ -56,3 +56,5 @@ int Add(a, b) => a + b;
 
 Function.Curried<int, int, int>(Add);
 ```
+
+Examples of usage are available [here](https://github.com/TolikPylypchuk/CSX/blob/master/CSX.Tests/Functions/FunctionTests.cs).

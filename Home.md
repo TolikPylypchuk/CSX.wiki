@@ -7,7 +7,7 @@ This library contains the following:
 - Options
 - Lists
 - Results
-- [Enumerators](https://github.com/TolikPylypchuk/CSX/wiki/Enumerators)
+- [Collections](https://github.com/TolikPylypchuk/CSX/wiki/Collections)
 - [Functions](https://github.com/TolikPylypchuk/CSX/wiki/Functions)
 
 I chose to implement those structures using inheritance, with the base class being the structure, and subclasses its cases. I'm not sure it's the best way to do it, but it lets polymorphism deal with choosing the right cases thus eliminating a lot of boilerplate. And it's similar to Scala's sealed trait/final case classes pattern of defining union types.

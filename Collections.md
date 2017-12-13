@@ -1,4 +1,10 @@
-# Empty Enumerator
+# Empty collections
+
+## Empty Enumerable
+
+An `EmptyEnumerable<T>` is an enumerable which doesn't contain any elements. Its `GetEnumerator` methods return an `EmptyEnumerator<T>`.
+
+## Empty Enumerator
 
 An empty enumerator of type `T` is represented by the class `EmptyEnumerator<T>`. This class has no state and is implemented as a singleton. The single instance can be accessed via the `Instance` property.
 

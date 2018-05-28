@@ -14,4 +14,4 @@ An empty enumerator of type `T` is represented by the class `EmptyEnumerator<T>`
 
 `Current` gets the default value of type `T`. This property should never be called as per the specification of enumerators (because `MoveNext()` returns false).
 
-Examples of usage are available [here](https://github.com/TolikPylypchuk/CSX/blob/master/CSX.Tests/Enumerators/EmptyEnumeratorTests.cs).
+Examples of usage are available [here](https://github.com/TolikPylypchuk/CSX/blob/master/CSX.Tests/Collections/EmptyEnumeratorTests.cs).

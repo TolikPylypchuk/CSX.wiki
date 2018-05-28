@@ -4,7 +4,7 @@
 
 An `EmptyEnumerable<T>` is an enumerable which doesn't contain any elements. This class has no state and is implemented as a singleton. The single instance can be accessed via the `Instance` property.
 
-The `GetEnumerator` methods return an `EmptyEnumerator<T>`.
+The `GetEnumerator` method returns an `EmptyEnumerator<T>`.
 
 ## Empty Enumerator
 

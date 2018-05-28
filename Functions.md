@@ -11,7 +11,7 @@ The `Cast<T, TBase>` function returns the provided argument as a value of type `
 It can be used, for example, to cast `Option<TDerived>` to `Option<TBase>`. Because .NET does not support variance in classes, `Option<Base>` is not the base class of `Option<Derived>`, so the cast must be used as a workaround.
 
 ```c#
-using static CSX.Function;
+using static CSX.Functions.Function;
 
 class Base { }
 class Derived : Base { }

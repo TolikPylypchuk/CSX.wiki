@@ -4,7 +4,7 @@
 
 The `Identity<T>` function simply returns the provided argument.
 
-## Cast
+## Cast and UnsafeCast
 
 The `Cast<T, TBase>` function returns the provided argument as a value of type `TBase` which is a base type of `T`.
 
@@ -28,6 +28,8 @@ DoStuff(option); // This will not compile
 
 DoStuff(option.Map(Cast<Derived, Base>)); // However, this will compile
 ```
+
+The `UnsafeCast<TFrom, TTo>` function returns the provided argument as a value of type `TTo` using the `as` operator.
 
 # Function Currying
 

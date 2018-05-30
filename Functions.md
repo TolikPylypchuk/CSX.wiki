@@ -31,6 +31,10 @@ DoStuff(option.Map(Cast<Derived, Base>)); // However, this will compile
 
 The `UnsafeCast<TFrom, TTo>` function returns the provided argument as a value of type `TTo` using the `as` operator.
 
+# IsNull and IsNotNull
+
+The `IsNull` and `IsNotNull` extension methods can be used to determine whether an object is `null` or not.
+
 # Function Currying
 
 If you aren't familiar with the concept of function currying, please read one of the many explanations available on the web.

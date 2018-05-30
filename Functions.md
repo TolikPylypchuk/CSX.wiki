@@ -43,7 +43,7 @@ If you aren't familiar with the concept of function currying, please read one of
 
 The implementation of function currying is based on Mike Hadlow's [blog post](http://mikehadlow.blogspot.com/2008/03/currying-in-c-with-oliver-sturm.html).
 
-There are extension methods to curry functions. They are defined for all `Func` types (17 total) and for all `Action` types (also 17). They are all called `Curried`.
+There are extension methods in the `Function` class to curry functions. They are defined for all `Func` types (17 total) and for all `Action` types (also 17). They are all called `Curried`.
 
 Here's an example:
 ```c#

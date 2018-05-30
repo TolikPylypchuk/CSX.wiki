@@ -1,5 +1,7 @@
 # Predefined functions
 
+The predefined functions are implemented as extension methods in the `Function` class.
+
 ## Identity
 
 The `Identity<T>` function simply returns the provided argument.
@@ -31,7 +33,7 @@ DoStuff(option.Map(Cast<Derived, Base>)); // However, this will compile
 
 The `UnsafeCast<TFrom, TTo>` function returns the provided argument as a value of type `TTo` using the `as` operator.
 
-# IsNull and IsNotNull
+## IsNull and IsNotNull
 
 The `IsNull` and `IsNotNull` functions can be used to determine whether an object is `null` or not.
 

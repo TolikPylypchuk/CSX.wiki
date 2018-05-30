@@ -33,7 +33,7 @@ The `UnsafeCast<TFrom, TTo>` function returns the provided argument as a value o
 
 # IsNull and IsNotNull
 
-The `IsNull` and `IsNotNull` extension methods can be used to determine whether an object is `null` or not.
+The `IsNull` and `IsNotNull` functions can be used to determine whether an object is `null` or not.
 
 # Function Currying
 
